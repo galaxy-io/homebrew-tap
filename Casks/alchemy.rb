@@ -24,7 +24,7 @@ cask "alchemy" do
   end
 
   name "alchemy"
-  desc "Client for Alchemy, a runtime for fast, isolated, strongly typed compute functions"
+  desc "Runtime for fast, isolated, strongly typed compute functions"
   homepage "https://github.com/galaxy-io/alchemy"
 
   livecheck do
@@ -39,5 +39,5 @@ cask "alchemy" do
     end
   end
 
-  # No zap stanza required
+  zap :not_required
 end
